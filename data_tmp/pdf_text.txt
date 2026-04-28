@@ -1,0 +1,102 @@
+  Department  of  Computer  Engineering  and  Applications  Institute  of  Engineering  &  Technology  Course  Curriculum  (w  e  f  Session  2025-26)  
+  
+ 
+DSA(BCSC  0006)  End  Term:  Syllabus  &   
+Practice
+ 
+Sheet
+ 
+ 
+Course:  B.Tech  CSE  /  CS  (All  Branches)   Year  /  Semester:  2nd  Year  –  Even  Semester   Session:  2025–26   Subject:  Data  Structures  &  Algorithms   Assessment  Type:  Main  Exam  
+Assessment  Pattern   
+Section-A:
+ 
+MCQs
+ 
+(20
+ 
+Marks)
+  Question  Type  No.  of  Questions  
+Marks  per  Questions  
+Total  Marks  Description  
+Definitions  10  0.5  5  Core  DSA  concepts  &  comparisons  
+Debug  &  Testing  10  0.5  5  Code  correction  &  error  handling  
+Output-based  20  0.5  10  Pseudocode/algorithm  tracing  
+Total  MCQs  40   20  Marks    
+ 
+Section-B:
+ 
+Coding
+ 
+(25
+ 
+Marks)
+  Question  Type  No.  of  Questions  
+Marks  per  Questions  
+Total  Marks  Focus  Area  
+Easy  2  4  8  Fundamental  coding  
+Medium  2  5  10  Applied  mid-level  problems  
+Hard  1  7  7  Industry-aligned  problem  solving  
+Total  Coding  5   25  Marks   
+
+  Department  of  Computer  Engineering  and  Applications  Institute  of  Engineering  &  Technology  Course  Curriculum  (w  e  f  Session  2025-26)  
+  
+ 
+Syllabus  Coverage  with  Practice  Questions:   Topics  Syllabus  Coverage  Practice  Questions  Array  
+Traversal,  Insertion,  Deletion,  Arrays,  Practical  Problems  Involving  Array  and  String   Operations.  Searching:  Linear  Search,  Binary  Search,  Sorting:  Bubble  Sort,  Selection  Sort.  
+        1.Reverse  an  Array        2.Check  if  Array  is  Palindrome        3.Two  Sum  II  (Sorted  Array)        4.Remove  Duplicates  from  Sorted  Array        5.Move  Zeroes        6.Sum  of  Subarray  of  Size  K        7.Average  of  Subarray  of  Size  K        8.Maximum  Element  in  Subarray  of       Size  K        9.Count  Subarrays  of  Size  K
+ String  
+●  String  Functions  ●  Character  Functions  ●  String  Traversal  
+1.  Reverse  a  String 2.  Check  Palindrome  String 3.  Count  Vowels  and  Consonants 4.  Reverse  each  word  of  String  5.  Reverse  Vowels  of  String  6.  Maximum  Vowels  in  substring  of  size  K  7.  Find  All  Anagrams  in  a  String  8.  Substring  of  size  three  with  Distinct  Characters  
+9.
+ 
+Find
+ 
+Common
+ 
+Characters
+ Linked  List  
+Singly  Linked  List:  Implementation  and  Operations  (Insertion,  Deletion,   Traversal),  Doubly  Linked  List:  Implementation  and  Operations,  Circular  Linked  List:   Implementation  and  Operations  
+1.  Insert  at  Beginning 2.  Insert  at  End 3.  Insert  at  Position  k  4.  Delete  First  Node 5.  Delete  Last  Node 6.  Search  an  Element  7.  Reverse  a  Linked  List  8.  Linked  List  Cycle  9.  Count  Number  of  Nodes
+ 
+
+  Department  of  Computer  Engineering  and  Applications  Institute  of  Engineering  &  Technology  Course  Curriculum  (w  e  f  Session  2025-26)  
+  
+ 
+ Stack  &  Queues  
+Stack  Operations:  Push,  Pop,  Peek.  Array-Based  and  Linked-List-Based   Implementations,  Applications:  Infix  to  Postfix  Conversion,  Postfix  Evaluation  ,  Monotonic  Stack,  Balanced  String  Queues:  Operations:  Enqueue,  Dequeue.  Implementations:  Array  and  Linked-List,  Circular   Queues  and  Double-Ended  Queues  (Deques)  
+1.  Valid  Parentheses 2.  Remove  All  Adjacent  Duplicates  in  String 3.  Baseball  game(Stack  operations)  4.  Backspace  String  compare  5.Implement  Stack  using  Queues  6.  Maximum  Nesting  Depth  of  the  Parentheses  7.  Next  Greater  Element
+ 8.  Implement  Queue  using  Stack  
+9.
+ 
+Design
+ 
+Circular
+ 
+Deque
+ Tree  
+Basic  Terminology  Tree  traversal  ●  Preorder  ●  Post  Order  ●  Inorder  Binary  search  Tree  
+1.  Count  Total  Nodes  in  a  Binary  Tree 2.  Height  (Max  Depth)  of  Binary  Tree 3.  Print  Preorder  Traversal 4.  Print  Postorder  Traversal 5.  Print  Inorder  Traversal 6.  Symmetric  Tree  7.  Cousins  in  Binary  Tree  8.  Binary  Tree  Level  Order  traversal  9.Find  Maximum  &  Minimum  Value  in  
+Tree
+ 10.  Diameter  of  Binary  tree
+ Graph  Basic  Terminologies,  adjacency  matrices,  adjacency  lists,  graph  traversal  algorithms,  depth-first  search  &  breadth-first  search.  
+1.  BFS  Traversal  of  Graph  2.  DFS  Traversal  of  Graph  3.  Count  number  of  connected  components  
+Recursion  Recursive  Function  Structure:  Base  Case  and  Recursive  Case.  Recursion  vs.  Iteration.  
+1.  Power  of  Two  2.  Reverse  Linked  List  
+ 
+
+  Department  of  Computer  Engineering  and  Applications  Institute  of  Engineering  &  Technology  Course  Curriculum  (w  e  f  Session  2025-26)  
+  
+ Important  Notes  for  Students  •  Focus  on  traversal  order  carefully  •  Dry  run  tree  diagrams  before  coding  •  Practice  recursion  base  condition  •  Understand  node  visiting  sequence  •  Solve  using  clean  logic  and  proper  functions   Preparation  Tip   If  you  can  solve  easy,  medium,  and  hard  problems  from  the  same  topic,  you  are   
+progressing
+ 
+well
+ 
+in
+ 
+DSA.
+ 
+  Best  Wishes  DSA  Coordination  Team   
+DEPARTMENT  OF  COMPUTER  ENGINEERING  &  APPLICATIONS,  Institute  of  Engineering  &  Technology   
+  
+
