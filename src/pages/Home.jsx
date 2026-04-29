@@ -6,12 +6,12 @@ const Home = () => {
   const navigate = useNavigate();
 
   const glassCard = {
-    background: 'rgba(255,255,255,0.06)',
+    background: 'rgba(255,255,255,0.02)',
     backdropFilter: 'blur(24px)',
     WebkitBackdropFilter: 'blur(24px)',
-    border: '1px solid rgba(255,255,255,0.15)',
+    border: '1px solid rgba(255,255,255,0.08)',
     borderRadius: '20px',
-    boxShadow: '0 8px 32px rgba(0,0,0,0.35), inset 0 1px 0 rgba(255,255,255,0.12)',
+    boxShadow: '0 8px 32px rgba(0,0,0,0.2), inset 0 1px 0 rgba(255,255,255,0.05)',
   };
 
   return (
@@ -22,6 +22,7 @@ const Home = () => {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         exit={{ opacity: 0 }}
+        transition={{ duration: 0.15 }}
         style={{
           position: 'relative',
           zIndex: 1,
@@ -53,10 +54,7 @@ const Home = () => {
             letterSpacing: '-2px',
             marginBottom: '1.2rem',
             fontFamily: 'Inter, sans-serif',
-            background: 'linear-gradient(180deg, #fff 0%, rgba(255,255,255,0.75) 100%)',
-            WebkitBackgroundClip: 'text',
-            WebkitTextFillColor: 'transparent',
-            backgroundClip: 'text',
+            color: '#000',
           }}>
             Master Your{' '}
             <span style={{
@@ -160,7 +158,7 @@ const Home = () => {
           ].map((card) => (
             <motion.div
               key={card.title}
-              whileHover={{ scale: 1.03, background: 'rgba(255,255,255,0.09)' }}
+              whileHover={{ scale: 1.03, background: 'rgba(255,255,255,0.05)' }}
               style={{ ...glassCard, padding: '2rem 2rem', textAlign: 'left' }}
             >
               <h3 style={{ fontSize: '1.3rem', fontWeight: 700, marginBottom: '0.8rem', color: card.color }}>

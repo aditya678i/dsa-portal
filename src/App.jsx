@@ -1,4 +1,4 @@
-import { Routes, Route } from 'react-router-dom';
+import { Routes, Route, useLocation } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import Home from './pages/Home';
 import Syllabus from './pages/Syllabus';
@@ -7,12 +7,14 @@ import MCQ from './pages/MCQ';
 import { AnimatePresence } from 'framer-motion';
 
 function App() {
+  const location = useLocation();
+
   return (
     <div className="app-container">
       <Navbar />
       <main className="main-content">
-        <AnimatePresence mode="wait">
-          <Routes>
+        <AnimatePresence mode="sync">
+          <Routes location={location} key={location.pathname}>
             <Route path="/" element={<Home />} />
             <Route path="/syllabus" element={<Syllabus />} />
             <Route path="/leetcode" element={<Leetcode />} />

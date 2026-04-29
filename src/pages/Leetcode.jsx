@@ -3,7 +3,6 @@ import { motion, AnimatePresence } from 'framer-motion';
 import data from '../data.json';
 import CodeEditorMock from '../components/CodeEditorMock';
 import { ExternalLink, Code, ChevronRight, CheckCircle2 } from 'lucide-react';
-import { DemoGradient } from '../components/ui/background-snippets';
 
 const Leetcode = () => {
   const [activeTopic, setActiveTopic] = useState(data.syllabus.topics[0].name);
@@ -28,10 +27,8 @@ const Leetcode = () => {
   };
 
   return (
-    <>
-      <DemoGradient />
-      <motion.div
-        className="page-transition"
+    <motion.div
+      className="page-transition"
       initial={{ opacity: 0, x: -20 }}
       animate={{ opacity: 1, x: 0 }}
       exit={{ opacity: 0, x: 20 }}
@@ -294,7 +291,6 @@ const Leetcode = () => {
         )}
       </AnimatePresence>
     </motion.div>
-    </>
   );
 };
 
