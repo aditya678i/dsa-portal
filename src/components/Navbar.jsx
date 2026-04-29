@@ -1,5 +1,5 @@
 import { NavLink } from 'react-router-dom';
-import { Code2, BookOpen, BrainCircuit, Terminal } from 'lucide-react';
+import { Code2, BookOpen, BrainCircuit, Terminal, Activity } from 'lucide-react';
 import { motion } from 'framer-motion';
 
 const Navbar = () => {
@@ -15,6 +15,12 @@ const Navbar = () => {
         <span style={{ color: '#fff' }}>DSA Practice</span>
       </NavLink>
       <div className="nav-links">
+        <NavLink to="/progress" className={({ isActive }) => isActive ? "nav-link active" : "nav-link"}>
+          <div style={{display: 'flex', alignItems: 'center', gap: '8px'}}>
+            <Activity size={18} />
+            Progress
+          </div>
+        </NavLink>
         <NavLink to="/syllabus" className={({ isActive }) => isActive ? "nav-link active" : "nav-link"}>
           <div style={{display: 'flex', alignItems: 'center', gap: '8px'}}>
             <BookOpen size={18} />

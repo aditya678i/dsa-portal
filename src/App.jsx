@@ -4,6 +4,7 @@ import Home from './pages/Home';
 import Syllabus from './pages/Syllabus';
 import Leetcode from './pages/Leetcode';
 import MCQ from './pages/MCQ';
+import Progress from './pages/Progress';
 import { AnimatePresence } from 'framer-motion';
 
 function App() {
@@ -16,6 +17,7 @@ function App() {
         <AnimatePresence mode="sync">
           <Routes location={location} key={location.pathname}>
             <Route path="/" element={<Home />} />
+            <Route path="/progress" element={<Progress />} />
             <Route path="/syllabus" element={<Syllabus />} />
             <Route path="/leetcode" element={<Leetcode />} />
             <Route path="/mcq" element={<MCQ />} />

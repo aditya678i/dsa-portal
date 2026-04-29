@@ -339,11 +339,43 @@ const Leetcode = () => {
                       <motion.button
                         whileHover={{ scale: 1.08 }}
                         whileTap={{ scale: 0.94 }}
-                        onClick={() => setSolvedQs(prev => {
-                          const next = new Set(prev);
-                          next.has(q.id) ? next.delete(q.id) : next.add(q.id);
-                          return next;
-                        })}
+                        onClick={() => {
+                          setSolvedQs(prev => {
+                            const next = new Set(prev);
+                            const wasSolved = next.has(q.id);
+                            
+                            if (wasSolved) {
+                              next.delete(q.id);
+                            } else {
+                              next.add(q.id);
+                            }
+                            
+                            // Update Practice History in localStorage
+                            const probInfo = getProblemInfo(q.title);
+                            const diff = probInfo.difficulty.toLowerCase();
+                            
+                            let historyStr = localStorage.getItem("practice_history");
+                            let history = historyStr ? JSON.parse(historyStr) : {};
+                            
+                            const today = new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'short' });
+                            if (!history[today]) {
+                              history[today] = { easy: 0, medium: 0, hard: 0, topic: activeTopic };
+                            }
+                            
+                            if (diff === 'easy' || diff === 'medium' || diff === 'hard') {
+                              if (wasSolved) {
+                                history[today][diff] = Math.max(0, (history[today][diff] || 0) - 1);
+                              } else {
+                                history[today][diff] = (history[today][diff] || 0) + 1;
+                                history[today].topic = activeTopic; // Track most recent topic
+                              }
+                            }
+                            
+                            localStorage.setItem("practice_history", JSON.stringify(history));
+                            
+                            return next;
+                          });
+                        }}
                         title={isSolved ? 'Mark unsolved' : 'Mark solved'}
                         style={{
                           display: 'flex',
@@ -400,11 +432,34 @@ const Leetcode = () => {
                 <CodeEditorMock
                   question={editingQuestion}
                   onClose={() => setEditingQuestion(null)}
-                  onSolved={() => setSolvedQs(prev => {
-                    const next = new Set(prev);
-                    next.add(editingQuestion.id);
-                    return next;
-                  })}
+                  onSolved={() => {
+                    // Update Local State
+                    setSolvedQs(prev => {
+                      const next = new Set(prev);
+                      next.add(editingQuestion.id);
+                      return next;
+                    });
+                    
+                    // Track Real-time History for the Bar Chart
+                    const probInfo = getProblemInfo(editingQuestion.title);
+                    const diff = probInfo.difficulty.toLowerCase(); // 'easy', 'medium', 'hard'
+                    
+                    let historyStr = localStorage.getItem("practice_history");
+                    let history = historyStr ? JSON.parse(historyStr) : {};
+                    
+                    const today = new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'short' });
+                    if (!history[today]) {
+                      history[today] = { easy: 0, medium: 0, hard: 0, topic: activeTopic };
+                    }
+                    
+                    // Increment the solved count for today based on difficulty
+                    if (diff === 'easy' || diff === 'medium' || diff === 'hard') {
+                      history[today][diff] = (history[today][diff] || 0) + 1;
+                      history[today].topic = activeTopic; // Track most recent topic
+                    }
+                    
+                    localStorage.setItem("practice_history", JSON.stringify(history));
+                  }}
                 />
               </div>
             </motion.div>
