@@ -12,7 +12,7 @@ const Navbar = () => {
     >
       <NavLink to="/" className="nav-logo">
         <Code2 size={28} className="text-accent" color="#3b82f6" />
-        <span className="text-gradient">DSA Practice</span>
+        <span style={{ color: '#fff' }}>DSA Practice</span>
       </NavLink>
       <div className="nav-links">
         <NavLink to="/syllabus" className={({ isActive }) => isActive ? "nav-link active" : "nav-link"}>

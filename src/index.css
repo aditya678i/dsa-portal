@@ -81,6 +81,34 @@ code, pre {
   background-clip: text;
 }
 
+@keyframes textShimmer {
+  0% {
+    text-shadow: 0 0 10px rgba(59, 130, 246, 0.2), 0 0 20px rgba(139, 92, 246, 0.2);
+    transform: scale(1);
+  }
+  50% {
+    text-shadow: 0 0 20px rgba(59, 130, 246, 0.6), 0 0 40px rgba(139, 92, 246, 0.6);
+    transform: scale(1.02);
+  }
+  100% {
+    text-shadow: 0 0 10px rgba(59, 130, 246, 0.2), 0 0 20px rgba(139, 92, 246, 0.2);
+    transform: scale(1);
+  }
+}
+
+.text-glow-animated {
+  display: inline-block;
+  animation: textShimmer 3s ease-in-out infinite;
+  color: var(--text-primary);
+  transition: transform 0.3s ease, text-shadow 0.3s ease;
+}
+
+.text-glow-animated:hover {
+  animation-play-state: paused;
+  transform: scale(1.05) translateY(-2px);
+  text-shadow: 0 0 30px rgba(59, 130, 246, 0.8), 0 0 60px rgba(236, 72, 153, 0.6);
+}
+
 /* Premium Button */
 .btn-premium {
   position: relative;
@@ -173,7 +201,7 @@ code, pre {
   justify-content: space-between;
   align-items: center;
   padding: 1.5rem 3rem;
-  background: rgba(10, 10, 15, 0.8);
+  background: transparent;
   backdrop-filter: blur(20px);
   border-bottom: 1px solid var(--border-glass);
   position: sticky;

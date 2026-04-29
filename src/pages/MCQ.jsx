@@ -2,26 +2,34 @@ import { useState, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { CheckCircle2, XCircle } from 'lucide-react';
 import data from '../data.json';
+import { ShaderBackground } from '../components/ui/shader-background';
 
 const MCQ = () => {
-  const [activeTopic, setActiveTopic] = useState('All');
+  const [activeTopic, setActiveTopic] = useState(data.mcqs[0].topic);
   const [answers, setAnswers] = useState({});
 
   const topics = useMemo(() => {
     const t = new Set(data.mcqs.map(m => m.topic));
-    return ['All', ...Array.from(t)];
+    return Array.from(t);
   }, []);
 
   const filteredMCQs = useMemo(() => {
-    if (activeTopic === 'All') return data.mcqs;
     return data.mcqs.filter(m => m.topic === activeTopic);
   }, [activeTopic]);
 
-  const getCorrectOption = (q) => (q.id * 7 + q.question.length) % q.options.length;
+  const getCorrectOption = (q) => q.correctOptionIndex !== undefined ? q.correctOptionIndex : 0;
 
   const handleSelectOption = (qId, optIndex) => {
     if (answers[qId] !== undefined) return;
     setAnswers(prev => ({ ...prev, [qId]: optIndex }));
+  };
+
+  const handleResetOption = (qId) => {
+    setAnswers(prev => {
+      const newAnswers = { ...prev };
+      delete newAnswers[qId];
+      return newAnswers;
+    });
   };
 
   const score = useMemo(() => {
@@ -34,21 +42,23 @@ const MCQ = () => {
   }, [answers]);
 
   return (
-    <motion.div
-      className="page-transition"
-      initial={{ opacity: 0, y: 10 }}
-      animate={{ opacity: 1, y: 0 }}
-      exit={{ opacity: 0 }}
-      transition={{ duration: 0.15 }}
-      style={{ padding: '2rem 0', maxWidth: '900px', margin: '0 auto' }}
-    >
+    <>
+      <ShaderBackground />
+      <motion.div
+        className="page-transition"
+        initial={{ opacity: 0, y: 10 }}
+        animate={{ opacity: 1, y: 0 }}
+        exit={{ opacity: 0 }}
+        transition={{ duration: 0.15 }}
+        style={{ padding: '2rem 0', maxWidth: '900px', margin: '0 auto', minHeight: '100vh', position: 'relative', zIndex: 10 }}
+      >
       {/* Header */}
       <div style={{ marginBottom: '2rem', textAlign: 'center' }}>
-        <h1 style={{ fontSize: '3rem', fontWeight: 800, marginBottom: '0.8rem' }}>
-          MCQ <span className="text-gradient">Question Bank</span>
+        <h1 className="text-glow-animated" style={{ fontSize: '3.5rem', fontWeight: 800, marginBottom: '0.8rem', letterSpacing: '-1px' }}>
+          MCQ <span style={{ color: '#60a5fa', textShadow: '0 0 15px rgba(96, 165, 250, 0.6)' }}>Question Bank</span>
         </h1>
         <p style={{ color: 'var(--text-secondary)', fontSize: '1.1rem' }}>
-          200+ topic-wise questions for end-term DSA practice.
+          Test your core CS fundamentals and concepts.
         </p>
         {/* Score tracker */}
         {score.total > 0 && (
@@ -74,29 +84,57 @@ const MCQ = () => {
       </div>
 
       {/* Topic filters */}
-      <div style={{ display: 'flex', gap: '0.6rem', flexWrap: 'wrap', marginBottom: '2rem', justifyContent: 'center' }}>
-        {topics.map(topic => (
-          <motion.button
-            key={topic}
-            whileHover={{ scale: 1.06, y: -2 }}
-            whileTap={{ scale: 0.95 }}
-            onClick={() => setActiveTopic(topic)}
-            style={{
-              padding: '7px 16px',
-              borderRadius: '999px',
-              fontSize: '0.85rem',
-              fontWeight: 500,
-              cursor: 'pointer',
-              transition: 'background 0.2s, border-color 0.2s',
-              background: activeTopic === topic ? 'rgba(59,130,246,0.22)' : 'rgba(255,255,255,0.05)',
-              border: activeTopic === topic ? '1px solid rgba(59,130,246,0.5)' : '1px solid rgba(255,255,255,0.1)',
-              color: activeTopic === topic ? '#93c5fd' : 'rgba(255,255,255,0.55)',
-              boxShadow: activeTopic === topic ? '0 0 16px rgba(59,130,246,0.2)' : 'none',
-            }}
-          >
-            {topic}
-          </motion.button>
-        ))}
+      <div style={{
+        display: 'flex', gap: '0.8rem', flexWrap: 'wrap', marginBottom: '3rem', justifyContent: 'center',
+        background: 'rgba(20, 20, 30, 0.4)',
+        padding: '1.2rem',
+        borderRadius: '20px',
+        border: '1px solid rgba(255, 255, 255, 0.05)',
+        backdropFilter: 'blur(10px)',
+        boxShadow: '0 8px 32px rgba(0, 0, 0, 0.3)'
+      }}>
+        {topics.map(topic => {
+          const isActive = activeTopic === topic;
+          return (
+            <div key={topic} style={{ position: 'relative' }}>
+              {isActive && (
+                <motion.div
+                  layoutId="activeTopicIndicator"
+                  transition={{ type: "spring", stiffness: 300, damping: 30 }}
+                  style={{
+                    position: 'absolute',
+                    inset: 0,
+                    borderRadius: '999px',
+                    background: 'rgba(59,130,246,0.3)',
+                    border: '1px solid rgba(59,130,246,0.8)',
+                    boxShadow: '0 0 20px rgba(59,130,246,0.4), inset 0 0 10px rgba(59,130,246,0.2)'
+                  }}
+                />
+              )}
+              <motion.button
+                whileHover={!isActive ? { scale: 1.05, y: -2, background: 'rgba(255,255,255,0.08)' } : {}}
+                whileTap={{ scale: 0.95 }}
+                onClick={() => setActiveTopic(topic)}
+                style={{
+                  position: 'relative',
+                  zIndex: 1,
+                  padding: '10px 20px',
+                  borderRadius: '999px',
+                  fontSize: '0.95rem',
+                  fontWeight: 600,
+                  cursor: 'pointer',
+                  transition: 'color 0.3s',
+                  background: 'transparent',
+                  border: isActive ? '1px solid transparent' : '1px solid rgba(255,255,255,0.08)',
+                  color: isActive ? '#ffffff' : 'rgba(255,255,255,0.6)',
+                  textShadow: isActive ? '0 0 10px rgba(255,255,255,0.5)' : 'none',
+                }}
+              >
+                {topic}
+              </motion.button>
+            </div>
+          );
+        })}
       </div>
 
       {/* Questions */}
@@ -119,24 +157,33 @@ const MCQ = () => {
               <motion.div
                 key={q.id}
                 initial={{ opacity: 0, y: 8 }}
-                animate={{ opacity: 1, y: 0 }}
+                animate={
+                  isAnswered && !isCorrectAnswer
+                    ? { opacity: 1, y: 0, x: [-5, 5, -5, 5, 0], transition: { duration: 0.4 } }
+                    : { opacity: 1, y: 0, x: 0 }
+                }
                 exit={{ opacity: 0, scale: 0.97 }}
                 transition={{ delay: Math.min(index * 0.02, 0.2), duration: 0.2 }}
                 style={{
                   background: isAnswered
                     ? isCorrectAnswer
-                      ? 'rgba(74,222,128,0.05)'
-                      : 'rgba(248,113,113,0.05)'
+                      ? 'rgba(74,222,128,0.08)'
+                      : 'rgba(248,113,113,0.08)'
                     : 'rgba(255,255,255,0.04)',
                   backdropFilter: 'blur(16px)',
                   border: isAnswered
                     ? isCorrectAnswer
-                      ? '1px solid rgba(74,222,128,0.25)'
-                      : '1px solid rgba(248,113,113,0.25)'
+                      ? '1px solid rgba(74,222,128,0.4)'
+                      : '1px solid rgba(248,113,113,0.4)'
                     : '1px solid rgba(255,255,255,0.08)',
+                  boxShadow: isAnswered
+                    ? isCorrectAnswer
+                      ? '0 0 30px rgba(74,222,128,0.15)'
+                      : '0 0 30px rgba(248,113,113,0.15)'
+                    : '0 4px 20px rgba(0,0,0,0.2)',
                   borderRadius: '16px',
                   padding: '1.8rem 2rem',
-                  transition: 'background 0.4s, border-color 0.4s',
+                  transition: 'background 0.4s, border-color 0.4s, box-shadow 0.4s',
                 }}
               >
                 {/* Question */}
@@ -224,17 +271,44 @@ const MCQ = () => {
                       transition={{ duration: 0.3 }}
                       style={{
                         paddingLeft: '2.5rem',
-                        fontSize: '0.9rem',
+                        fontSize: '0.95rem',
                         fontWeight: 600,
                         color: isCorrectAnswer ? '#4ade80' : '#f87171',
                         display: 'flex',
                         alignItems: 'center',
+                        justifyContent: 'space-between',
                         gap: '6px',
                       }}
                     >
-                      {isCorrectAnswer
-                        ? '🎉 Correct! Great job!'
-                        : `❌ Wrong! Correct answer was: ${q.options[correctOptIdx]}`}
+                      <span>
+                        {isCorrectAnswer
+                          ? '🎉 Correct! Great job!'
+                          : `❌ Wrong! Correct answer was: ${q.options[correctOptIdx]}`}
+                      </span>
+
+                      {!isCorrectAnswer && (
+                        <motion.button
+                          whileHover={{ scale: 1.05 }}
+                          whileTap={{ scale: 0.95 }}
+                          onClick={() => handleResetOption(q.id)}
+                          style={{
+                            padding: '6px 14px',
+                            background: 'rgba(248, 113, 113, 0.1)',
+                            border: '1px solid rgba(248, 113, 113, 0.3)',
+                            borderRadius: '8px',
+                            color: '#f87171',
+                            fontSize: '0.85rem',
+                            fontWeight: 600,
+                            cursor: 'pointer',
+                            display: 'flex',
+                            alignItems: 'center',
+                            gap: '4px',
+                            transition: 'all 0.2s',
+                          }}
+                        >
+                          Try Again
+                        </motion.button>
+                      )}
                     </motion.div>
                   )}
                 </AnimatePresence>
@@ -244,6 +318,7 @@ const MCQ = () => {
         </motion.div>
       </AnimatePresence>
     </motion.div>
+    </>
   );
 };
 

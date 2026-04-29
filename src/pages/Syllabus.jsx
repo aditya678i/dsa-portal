@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion';
 import data from '../data.json';
+import { MorphicBackground } from '../components/ui/morphic-background';
 
 const Syllabus = () => {
   return (
@@ -8,10 +9,15 @@ const Syllabus = () => {
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0, y: -20 }}
-      style={{ padding: '2rem 0' }}
+      style={{ padding: '2rem 0', position: 'relative', overflow: 'hidden', minHeight: '100vh' }}
     >
+      {/* Morphic bubble background — only on Syllabus page */}
+      <MorphicBackground ballColor="#3b82f6" />
+
+      {/* Content wrapper — sits above particles */}
+      <div style={{ position: 'relative', zIndex: 10 }}>
       <div style={{ marginBottom: '3rem', textAlign: 'center' }}>
-        <h1 style={{ fontSize: '3rem', fontWeight: 800, marginBottom: '1rem' }}>
+        <h1 className="text-glow-animated" style={{ fontSize: '3.5rem', fontWeight: 800, marginBottom: '1rem', letterSpacing: '-1px' }}>
           Assessment <span className="text-gradient">Pattern</span>
         </h1>
         <p style={{ color: 'var(--text-secondary)', fontSize: '1.2rem' }}>
@@ -127,6 +133,7 @@ const Syllabus = () => {
             </div>
           </motion.div>
         ))}
+      </div>
       </div>
     </motion.div>
   );

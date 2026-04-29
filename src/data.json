@@ -9,7 +9,8 @@
                 "B) A step-by-step procedure for solving a problem",
                 "C) A type of hardware",
                 "D) A data structure"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 2,
@@ -20,7 +21,8 @@
                 "B) Maximum memory consumed by the algorithm",
                 "C) Number of lines of code",
                 "D) Disk space used"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 3,
@@ -31,7 +33,8 @@
                 "B) Linked List",
                 "C) Stack",
                 "D) Tree"
-            ]
+            ],
+            "correctOptionIndex": 3
         },
         {
             "id": 4,
@@ -42,7 +45,8 @@
                 "B) The exact running time",
                 "C) The upper bound of complexity",
                 "D) Average case only"
-            ]
+            ],
+            "correctOptionIndex": 2
         },
         {
             "id": 5,
@@ -53,7 +57,8 @@
                 "B) Logical description of data and operations",
                 "C) Hardware architecture",
                 "D) Operating system services"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 6,
@@ -64,7 +69,8 @@
                 "B) O(n log n)",
                 "C) O(2^n)",
                 "D) O(n!)"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 7,
@@ -75,7 +81,8 @@
                 "B) O(log n)",
                 "C) O(n^2)",
                 "D) O(1)"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 8,
@@ -86,7 +93,8 @@
                 "B) Stack",
                 "C) Array",
                 "D) Queue"
-            ]
+            ],
+            "correctOptionIndex": 2
         },
         {
             "id": 9,
@@ -97,7 +105,8 @@
                 "B) Maintains relative order of equal elements",
                 "C) Always takes O(n log n)",
                 "D) Cannot be implemented recursively"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 10,
@@ -108,7 +117,8 @@
                 "B) Optimization problems with overlapping subproblems",
                 "C) Linear search",
                 "D) Memory management"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 11,
@@ -119,7 +129,8 @@
                 "B) Theta",
                 "C) Delta",
                 "D) Big O"
-            ]
+            ],
+            "correctOptionIndex": 2
         },
         {
             "id": 12,
@@ -130,7 +141,8 @@
                 "B) Incorrect, it measures growth relative to input",
                 "C) Incorrect, it measures lines of code",
                 "D) Incorrect, it measures file size"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 13,
@@ -141,7 +153,8 @@
                 "B) It has low time and space complexity",
                 "C) It is written in C++",
                 "D) It is very long"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 14,
@@ -152,7 +165,8 @@
                 "B) O(log n)",
                 "C) O(1)",
                 "D) O(n^2)"
-            ]
+            ],
+            "correctOptionIndex": 2
         },
         {
             "id": 15,
@@ -163,7 +177,8 @@
                 "B) Fixed size allocated at compile time",
                 "C) Size that grows at runtime",
                 "D) No size limit"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 16,
@@ -174,7 +189,8 @@
                 "B) 0",
                 "C) Index Out of Bounds Error",
                 "D) Null"
-            ]
+            ],
+            "correctOptionIndex": 2
         },
         {
             "id": 17,
@@ -185,7 +201,8 @@
                 "B) Row-major or Column-major order",
                 "C) Tree format",
                 "D) Stack format"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 18,
@@ -196,7 +213,8 @@
                 "B) 2",
                 "C) 3",
                 "D) 4"
-            ]
+            ],
+            "correctOptionIndex": 2
         },
         {
             "id": 19,
@@ -207,7 +225,8 @@
                 "B) Address of first element",
                 "C) Middle address",
                 "D) Size of array"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 20,
@@ -218,7 +237,8 @@
                 "B) O(n)",
                 "C) O(log n)",
                 "D) O(n^2)"
-            ]
+            ],
+            "correctOptionIndex": 0
         },
         {
             "id": 21,
@@ -229,7 +249,8 @@
                 "B) Prints 1 3",
                 "C) Array Index Out of Bounds",
                 "D) Infinite Loop"
-            ]
+            ],
+            "correctOptionIndex": 2
         },
         {
             "id": 22,
@@ -240,7 +261,8 @@
                 "B) Base + i * size_of_element",
                 "C) Base - i",
                 "D) i * size_of_element"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 23,
@@ -251,7 +273,8 @@
                 "B) O(log n)",
                 "C) O(1)",
                 "D) O(n log n)"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 24,
@@ -262,7 +285,8 @@
                 "B) 5",
                 "C) 6",
                 "D) 10"
-            ]
+            ],
+            "correctOptionIndex": 3
         },
         {
             "id": 25,
@@ -273,7 +297,8 @@
                 "B) Reference/Pointer",
                 "C) Copy",
                 "D) Name"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 26,
@@ -284,7 +309,8 @@
                 "B) Many zero elements",
                 "C) No zero elements",
                 "D) Only one row"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 27,
@@ -295,7 +321,8 @@
                 "B) Access by index",
                 "C) Deletion from middle",
                 "D) Insertion at start"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 28,
@@ -306,7 +333,8 @@
                 "B) Array elements must be same type",
                 "C) Array index can be negative",
                 "D) Arrays use contiguous memory"
-            ]
+            ],
+            "correctOptionIndex": 2
         },
         {
             "id": 29,
@@ -317,7 +345,8 @@
                 "B) 4",
                 "C) 5",
                 "D) 2"
-            ]
+            ],
+            "correctOptionIndex": 2
         },
         {
             "id": 30,
@@ -328,7 +357,8 @@
                 "B) Shifting of elements",
                 "C) Reversing the array",
                 "D) No effort"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 31,
@@ -339,7 +369,8 @@
                 "B) '\\0'",
                 "C) '.'",
                 "D) ' '"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 32,
@@ -350,7 +381,8 @@
                 "B) Immutable",
                 "C) Arrays of integers",
                 "D) Only 10 characters long"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 33,
@@ -361,7 +393,8 @@
                 "B) e",
                 "C) l",
                 "D) Error"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 34,
@@ -372,7 +405,8 @@
                 "B) A contiguous part of a string",
                 "C) A non-contiguous part",
                 "D) A string length"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 35,
@@ -383,7 +417,8 @@
                 "B) String is immutable",
                 "C) Index out of bounds",
                 "D) No error"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 36,
@@ -394,7 +429,8 @@
                 "B) O(n)",
                 "C) O(log n)",
                 "D) O(n^2)"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 37,
@@ -405,7 +441,8 @@
                 "B) dsa",
                 "C) Error",
                 "D) dsa3"
-            ]
+            ],
+            "correctOptionIndex": 0
         },
         {
             "id": 38,
@@ -416,7 +453,8 @@
                 "B) Dictionary order",
                 "C) Random",
                 "D) Frequency based"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 39,
@@ -427,7 +465,8 @@
                 "B) strcat()",
                 "C) strlen()",
                 "D) strcmp()"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 40,
@@ -438,7 +477,8 @@
                 "B) 2",
                 "C) 3",
                 "D) 0"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 41,
@@ -449,7 +489,8 @@
                 "B) KMP Algorithm",
                 "C) Bubble Sort",
                 "D) Dijkstra"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 42,
@@ -460,7 +501,8 @@
                 "B) Same characters with same frequency",
                 "C) Same starting letter",
                 "D) Reversing one string"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 43,
@@ -471,29 +513,32 @@
                 "B) s.length();",
                 "C) s = null; s.charAt(0);",
                 "D) s + \" \";"
-            ]
+            ],
+            "correctOptionIndex": 2
         },
         {
             "id": 44,
-            "topic": "NullPointerException",
+            "topic": "Strings",
             "question": "Q44. [Def] A palindrome string:",
             "options": [
                 "A) Reads same forward and backward",
                 "B) Has no vowels",
                 "C) Is uppercase",
                 "D) Is empty only"
-            ]
+            ],
+            "correctOptionIndex": 0
         },
         {
             "id": 45,
-            "topic": "NullPointerException",
+            "topic": "Strings",
             "question": "Q45. [Def] Conversion of 'A' to 'a' involves:",
             "options": [
                 "A) Adding 32 to ASCII",
                 "B) Subtracting 32",
                 "C) Reversing",
                 "D) No change"
-            ]
+            ],
+            "correctOptionIndex": 0
         },
         {
             "id": 46,
@@ -504,7 +549,8 @@
                 "B) Stop infinite recursion",
                 "C) Call another function",
                 "D) Print the output"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 47,
@@ -515,7 +561,8 @@
                 "B) Stack",
                 "C) Tree",
                 "D) Linked List"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 48,
@@ -526,139 +573,152 @@
                 "B) 1 2 3",
                 "C) 3 3 3",
                 "D) Error"
-            ]
+            ],
+            "correctOptionIndex": 0
         },
         {
             "id": 49,
-            "topic": "}",
+            "topic": "Recursion",
             "question": "Q49. [Error] Stack overflow occurs when:",
             "options": [
                 "A) Base case is reached early",
                 "B) Too many recursive calls without reaching base case",
                 "C) The array is full",
                 "D) Memory is cleared"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 50,
-            "topic": "}",
+            "topic": "Recursion",
             "question": "Q50. [Def] Tail recursion is:",
             "options": [
                 "A) Recursive call is at the start",
                 "B) Recursive call is the last action",
                 "C) No base case",
                 "D) Multiple recursive calls"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 51,
-            "topic": "}",
+            "topic": "Recursion",
             "question": "Q51. [Def] Fibonacci sequence is best solved by:",
             "options": [
                 "A) Linear iteration",
                 "B) Recursion (though inefficient without memoization)",
                 "C) Sorting",
                 "D) Queue"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 52,
-            "topic": "}",
+            "topic": "Recursion",
             "question": "Q52. [Output] What is the output of fun(4)?\nint fun(int n) {\nif(n==1) return 1;\nreturn n * fun(n-1);",
             "options": [
                 "A) 4",
                 "B) 10",
                 "C) 24",
                 "D) 1"
-            ]
+            ],
+            "correctOptionIndex": 2
         },
         {
             "id": 53,
-            "topic": "}",
+            "topic": "Recursion",
             "question": "Q53. [Def] Time complexity of Towers of Hanoi:",
             "options": [
                 "A) O(n)",
                 "B) O(2^n)",
                 "C) O(n^2)",
                 "D) O(log n)"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 54,
-            "topic": "}",
+            "topic": "Recursion",
             "question": "Q54. [Def] Direct recursion is when:",
             "options": [
                 "A) A calls B, B calls A",
                 "B) A calls itself",
                 "C) A calls B",
                 "D) No calls made"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 55,
-            "topic": "}",
+            "topic": "Recursion",
             "question": "Q55. [Output] Output of fun(3)?\nvoid fun(int n) {\nif(n==0) return;\nfun(n-1);\nSystem.out.print(n+\" \");",
             "options": [
                 "A) 1 2 3",
                 "B) 3 2 1",
                 "C) 2 1 3",
                 "D) Error"
-            ]
+            ],
+            "correctOptionIndex": 0
         },
         {
             "id": 56,
-            "topic": "}",
+            "topic": "Recursion",
             "question": "Q56. [Error] Identify the error in this factorial function:\nint fact(int n) { if(n==0) return 1; return n * fact(n-1); }",
             "options": [
                 "A) Wrong math",
                 "B) Infinite recursion for n < 0",
                 "C) Missing parameter",
                 "D) Syntax error"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 57,
-            "topic": "}",
+            "topic": "Recursion",
             "question": "Q57. [Def] Indirect recursion involves:",
             "options": [
                 "A) A single function",
                 "B) A cycle of function calls",
                 "C) No functions",
                 "D) Iteration"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 58,
-            "topic": "}",
+            "topic": "Recursion",
             "question": "Q58. [Def] Space complexity of recursion is due to:",
             "options": [
                 "A) Array allocation",
                 "B) Function call stack frames",
                 "C) Global variables",
                 "D) Heap memory"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 59,
-            "topic": "}",
+            "topic": "Recursion",
             "question": "Q59. [Output] Result of sum(3)?\nint sum(int n) {\nif(n==0) return 0;\nreturn n + sum(n-1);",
             "options": [
                 "A) 3",
                 "B) 6",
                 "C) 5",
                 "D) 0"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 60,
-            "topic": "}",
+            "topic": "Recursion",
             "question": "Q60. [Def] Converting recursion to iteration usually requires:",
             "options": [
                 "A) A tree",
                 "B) An explicit stack",
                 "C) A faster CPU",
                 "D) More parameters"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 61,
@@ -669,7 +729,8 @@
                 "B) Data and a pointer to next node",
                 "C) Data and a pointer to previous node",
                 "D) Two data fields"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 62,
@@ -680,7 +741,8 @@
                 "B) O(n)",
                 "C) O(log n)",
                 "D) O(n^2)"
-            ]
+            ],
+            "correctOptionIndex": 0
         },
         {
             "id": 63,
@@ -691,7 +753,8 @@
                 "B) Head",
                 "C) Middle",
                 "D) Any node"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 64,
@@ -702,7 +765,8 @@
                 "B) 20",
                 "C) Null",
                 "D) Error"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 65,
@@ -713,7 +777,8 @@
                 "B) NULL",
                 "C) Self",
                 "D) Middle node"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 66,
@@ -724,7 +789,8 @@
                 "B) head = null",
                 "C) free(head)",
                 "D) Both B and C depending on language"
-            ]
+            ],
+            "correctOptionIndex": 3
         },
         {
             "id": 67,
@@ -735,7 +801,8 @@
                 "B) O(log n)",
                 "C) O(n)",
                 "D) O(n log n)"
-            ]
+            ],
+            "correctOptionIndex": 2
         },
         {
             "id": 68,
@@ -746,7 +813,8 @@
                 "B) Frequent insertions/deletions",
                 "C) Binary search",
                 "D) Memory locality"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 69,
@@ -757,7 +825,8 @@
                 "B) Deletion of next node",
                 "C) Reversing",
                 "D) Traversal"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 70,
@@ -768,7 +837,8 @@
                 "B) 20 10",
                 "C) 10",
                 "D) 20"
-            ]
+            ],
+            "correctOptionIndex": 0
         },
         {
             "id": 71,
@@ -779,51 +849,56 @@
                 "B) head = node;",
                 "C) head.next.next = null;",
                 "D) node = head.next; (when head is null)"
-            ]
+            ],
+            "correctOptionIndex": 3
         },
         {
             "id": 72,
-            "topic": "NullPointerException",
+            "topic": "Singly Linked List",
             "question": "Q72. [Def] A 'Head' pointer stores:",
             "options": [
                 "A) First data value",
                 "B) Address of the first node",
                 "C) Number of nodes",
                 "D) Address of the last node"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 73,
-            "topic": "NullPointerException",
+            "topic": "Singly Linked List",
             "question": "Q73. [Def] Memory for nodes is allocated:",
             "options": [
                 "A) At compile time",
                 "B) Dynamically at runtime",
                 "C) In the stack",
                 "D) Contiguously"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 74,
-            "topic": "NullPointerException",
+            "topic": "Singly Linked List",
             "question": "Q74. [Def] To insert after a given node 'prev':",
             "options": [
                 "A) prev.next = newNode; newNode.next = prev.next;",
                 "B) newNode.next = prev.next; prev.next = newNode;",
                 "C) prev = newNode;",
                 "D) head = newNode;"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 75,
-            "topic": "NullPointerException",
+            "topic": "Singly Linked List",
             "question": "Q75. [Def] Self-referential structure means:",
             "options": [
                 "A) Pointer to global variable",
                 "B) Pointer to same structure type",
                 "C) Pointer to itself only",
                 "D) No pointers"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 76,
@@ -834,7 +909,8 @@
                 "B) One next pointer",
                 "C) Next and Prev pointers",
                 "D) No pointers"
-            ]
+            ],
+            "correctOptionIndex": 2
         },
         {
             "id": 77,
@@ -845,7 +921,8 @@
                 "B) Head",
                 "C) Second node",
                 "D) Previous node"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 78,
@@ -856,7 +933,8 @@
                 "B) Bidirectional traversal",
                 "C) Faster than arrays",
                 "D) Simpler implementation"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 79,
@@ -867,128 +945,140 @@
                 "B) temp != head (after first step)",
                 "C) temp == head",
                 "D) temp.next == null"
-            ]
+            ],
+            "correctOptionIndex": 0
         },
         {
             "id": 80,
-            "topic": "Infinite loop if checking for null",
+            "topic": "Doubly & Circular Linked Lists",
             "question": "Q80. [Def] To delete the only node in circular list:",
             "options": [
                 "A) head = null",
                 "B) head = head.next",
                 "C) head.next = null",
                 "D) tail = null"
-            ]
+            ],
+            "correctOptionIndex": 0
         },
         {
             "id": 81,
-            "topic": "Infinite loop if checking for null",
+            "topic": "Doubly & Circular Linked Lists",
             "question": "Q81. [Output] Output of curr.prev.data?",
             "options": [
                 "A) 10",
                 "B) 20",
                 "C) 30",
                 "D) Error"
-            ]
+            ],
+            "correctOptionIndex": 0
         },
         {
             "id": 82,
-            "topic": "10 <-> 20 <-> 30. curr is at 20.",
+            "topic": "Doubly & Circular Linked Lists",
             "question": "Q82. [Def] Space complexity of Doubly vs Singly:",
             "options": [
                 "A) Same",
                 "B) Doubly uses more (extra pointer)",
                 "C) Singly uses more",
                 "D) Depends on data"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 83,
-            "topic": "10 <-> 20 <-> 30. curr is at 20.",
+            "topic": "Doubly & Circular Linked Lists",
             "question": "Q83. [Def] Which is used in browser back/forward?",
             "options": [
                 "A) Singly",
                 "B) Doubly",
                 "C) Circular",
                 "D) Stack"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 84,
-            "topic": "10 <-> 20 <-> 30. curr is at 20.",
+            "topic": "Doubly & Circular Linked Lists",
             "question": "Q84. [Def] Time complexity to delete tail in Doubly (with tail pointer):",
             "options": [
                 "A) O(1)",
                 "B) O(n)",
                 "C) O(log n)",
                 "D) O(n^2)"
-            ]
+            ],
+            "correctOptionIndex": 0
         },
         {
             "id": 85,
-            "topic": "10 <-> 20 <-> 30. curr is at 20.",
+            "topic": "Doubly & Circular Linked Lists",
             "question": "Q85. [Def] Josephus problem is solved using:",
             "options": [
                 "A) Stack",
                 "B) Circular Linked List",
                 "C) Array",
                 "D) Tree"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 86,
-            "topic": "10 <-> 20 <-> 30. curr is at 20.",
+            "topic": "Doubly & Circular Linked Lists",
             "question": "Q86. [Error] Identify error:",
             "options": [
                 "A) p.next.prev = p;",
                 "B) p.prev.next = p;",
                 "C) p.next = p.prev;",
                 "D) p.prev = null; (at head)"
-            ]
+            ],
+            "correctOptionIndex": 2
         },
         {
             "id": 87,
-            "topic": "Incorrect logic for DLL",
+            "topic": "Doubly & Circular Linked Lists",
             "question": "Q87. [Def] Header circular list has:",
             "options": [
                 "A) No head",
                 "B) A special dummy node",
                 "C) Two heads",
                 "D) No tail"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 88,
-            "topic": "Incorrect logic for DLL",
+            "topic": "Doubly & Circular Linked Lists",
             "question": "Q88. [Def] Accessing tail in Circular list (with tail pointer only) takes:",
             "options": [
                 "A) O(n)",
                 "B) O(1)",
                 "C) O(log n)",
                 "D) O(n^2)"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 89,
-            "topic": "Incorrect logic for DLL",
+            "topic": "Doubly & Circular Linked Lists",
             "question": "Q89. [Def] DLL insertion requires updating how many pointers?",
             "options": [
                 "A) 1",
                 "B) 2",
                 "C) 4",
                 "D) 0"
-            ]
+            ],
+            "correctOptionIndex": 2
         },
         {
             "id": 90,
-            "topic": "Incorrect logic for DLL",
+            "topic": "Doubly & Circular Linked Lists",
             "question": "Q90. [Def] Which is a valid Circular DLL node?",
             "options": [
                 "A) next, prev, data",
                 "B) next, data",
                 "C) prev, data",
                 "D) data only"
-            ]
+            ],
+            "correctOptionIndex": 0
         },
         {
             "id": 91,
@@ -999,7 +1089,8 @@
                 "B) LIFO",
                 "C) Random",
                 "D) Priority"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 92,
@@ -1010,7 +1101,8 @@
                 "B) Push",
                 "C) Enqueue",
                 "D) Peek"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 93,
@@ -1021,7 +1113,8 @@
                 "B) Top element without removing",
                 "C) Size of stack",
                 "D) Null"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 94,
@@ -1032,7 +1125,8 @@
                 "B) 2",
                 "C) 3",
                 "D) Error"
-            ]
+            ],
+            "correctOptionIndex": 2
         },
         {
             "id": 95,
@@ -1043,7 +1137,8 @@
                 "B) Pop on empty stack",
                 "C) Overflow",
                 "D) Peek on full stack"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 96,
@@ -1054,7 +1149,8 @@
                 "B) Expression evaluation (Postfix)",
                 "C) BFS",
                 "D) Level order traversal"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 97,
@@ -1065,7 +1161,8 @@
                 "B) O(n)",
                 "C) O(log n)",
                 "D) O(n^2)"
-            ]
+            ],
+            "correctOptionIndex": 0
         },
         {
             "id": 98,
@@ -1076,7 +1173,8 @@
                 "B) System Stack",
                 "C) Queue",
                 "D) Array"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 99,
@@ -1087,7 +1185,8 @@
                 "B) Peek only",
                 "C) Push half",
                 "D) Circular stack"
-            ]
+            ],
+            "correctOptionIndex": 0
         },
         {
             "id": 100,
@@ -1098,7 +1197,8 @@
                 "B) C B A",
                 "C) B A C",
                 "D) Error"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 101,
@@ -1109,216 +1209,236 @@
                 "B) top = -1 initially",
                 "C) top++ after push when top == size-1",
                 "D) top-- on pop"
-            ]
+            ],
+            "correctOptionIndex": 2
         },
         {
             "id": 102,
-            "topic": "Overflow check",
+            "topic": "Stacks",
             "question": "Q102. [Def] Infix to Postfix conversion uses:",
             "options": [
                 "A) Stack",
                 "B) Queue",
                 "C) Tree",
                 "D) List"
-            ]
+            ],
+            "correctOptionIndex": 0
         },
         {
             "id": 103,
-            "topic": "Overflow check",
+            "topic": "Stacks",
             "question": "Q103. [Def] To implement Stack using Queue, how many queues are needed minimum?",
             "options": [
                 "A) 1",
                 "B) 2",
                 "C) 3",
                 "D) 4"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 104,
-            "topic": "Overflow check",
+            "topic": "Stacks",
             "question": "Q104. [Def] A stack is full when:",
             "options": [
                 "A) top == size",
                 "B) top == size - 1",
                 "C) top == -1",
                 "D) top == 0"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 105,
-            "topic": "Overflow check",
+            "topic": "Stacks",
             "question": "Q105. [Def] Balanced Parentheses problem uses:",
             "options": [
                 "A) Queue",
                 "B) Stack",
                 "C) Array",
                 "D) Recursion only"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 106,
-            "topic": "Overflow check",
+            "topic": "Queues",
             "question": "Q106. [Def] Queue follows the principle:",
             "options": [
                 "A) LIFO",
                 "B) FIFO",
                 "C) Random",
                 "D) Priority"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 107,
-            "topic": "Overflow check",
+            "topic": "Queues",
             "question": "Q107. [Def] Insertion in a queue is called:",
             "options": [
                 "A) Push",
                 "B) Pop",
                 "C) Enqueue",
                 "D) Dequeue"
-            ]
+            ],
+            "correctOptionIndex": 2
         },
         {
             "id": 108,
-            "topic": "Overflow check",
+            "topic": "Queues",
             "question": "Q108. [Def] Dequeue removes from which end?",
             "options": [
                 "A) Front",
                 "B) Rear",
                 "C) Top",
                 "D) Middle"
-            ]
+            ],
+            "correctOptionIndex": 0
         },
         {
             "id": 109,
-            "topic": "Overflow check",
+            "topic": "Queues",
             "question": "Q109. [Output] Output?\nenqueue(1); enqueue(2); dequeue(); peek();",
             "options": [
                 "A) 1",
                 "B) 2",
                 "C) 3",
                 "D) Error"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 110,
-            "topic": "Overflow check",
+            "topic": "Queues",
             "question": "Q110. [Def] Queue overflow check in array implementation:",
             "options": [
                 "A) rear == size - 1",
                 "B) front == rear",
                 "C) front == -1",
                 "D) rear == 0"
-            ]
+            ],
+            "correctOptionIndex": 0
         },
         {
             "id": 111,
-            "topic": "Overflow check",
+            "topic": "Queues",
             "question": "Q111. [Error] Identify error in Circular Queue full condition:",
             "options": [
                 "A) rear == front",
                 "B) (rear + 1) % size == front",
                 "C) rear == size - 1",
                 "D) front == 0"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 112,
-            "topic": "Overflow check",
+            "topic": "Queues",
             "question": "Q112. [Def] Application of Queue:",
             "options": [
                 "A) Undo in editor",
                 "B) Scheduling in OS (CPU)",
                 "C) DFS",
                 "D) Syntax parsing"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 113,
-            "topic": "Overflow check",
+            "topic": "Queues",
             "question": "Q113. [Def] A Deque is a:",
             "options": [
                 "A) Stack",
                 "B) Double Ended Queue",
                 "C) Priority Queue",
                 "D) Circular Queue"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 114,
-            "topic": "Overflow check",
+            "topic": "Queues",
             "question": "Q114. [Def] Time complexity of enqueue in a simple queue:",
             "options": [
                 "A) O(1)",
                 "B) O(n)",
                 "C) O(log n)",
                 "D) O(n^2)"
-            ]
+            ],
+            "correctOptionIndex": 0
         },
         {
             "id": 115,
-            "topic": "Overflow check",
+            "topic": "Queues",
             "question": "Q115. [Output] What is the output?\nenqueue(1); enqueue(2); enqueue(3); while(!empty) print(dequeue());",
             "options": [
                 "A) 1 2 3",
                 "B) 3 2 1",
                 "C) 1 3",
                 "D) Error"
-            ]
+            ],
+            "correctOptionIndex": 0
         },
         {
             "id": 116,
-            "topic": "Overflow check",
+            "topic": "Queues",
             "question": "Q116. [Error] Queue underflow condition:",
             "options": [
                 "A) front == -1",
                 "B) rear == -1",
                 "C) front > rear",
                 "D) Both A and C depending on implementation"
-            ]
+            ],
+            "correctOptionIndex": 3
         },
         {
             "id": 117,
-            "topic": "Overflow check",
+            "topic": "Queues",
             "question": "Q117. [Def] Priority Queue elements are removed based on:",
             "options": [
                 "A) Time of arrival",
                 "B) Priority value",
                 "C) Randomly",
                 "D) Size"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 118,
-            "topic": "Overflow check",
+            "topic": "Queues",
             "question": "Q118. [Def] Circular Queue avoids:",
             "options": [
                 "A) Memory wastage (false overflow)",
                 "B) Underflow",
                 "C) Complexity",
                 "D) Use of pointers"
-            ]
+            ],
+            "correctOptionIndex": 0
         },
         {
             "id": 119,
-            "topic": "Overflow check",
+            "topic": "Queues",
             "question": "Q119. [Def] To implement Queue using Stack, how many stacks are needed?",
             "options": [
                 "A) 1",
                 "B) 2",
                 "C) 3",
                 "D) 4"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 120,
-            "topic": "Overflow check",
+            "topic": "Queues",
             "question": "Q120. [Def] BFS (Breadth First Search) uses:",
             "options": [
                 "A) Stack",
                 "B) Queue",
                 "C) List",
                 "D) Array"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 121,
@@ -1329,7 +1449,8 @@
                 "B) B-Tree",
                 "C) AVL Tree",
                 "D) Ternary Tree"
-            ]
+            ],
+            "correctOptionIndex": 0
         },
         {
             "id": 122,
@@ -1340,7 +1461,8 @@
                 "B) 0",
                 "C) -1",
                 "D) n"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 123,
@@ -1351,7 +1473,8 @@
                 "B) Left-Root-Right",
                 "C) Left-Right-Root",
                 "D) Root-Right-Left"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 124,
@@ -1362,7 +1485,8 @@
                 "B) 1 2 3",
                 "C) 2 3 1",
                 "D) 3 2 1"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 125,
@@ -1373,7 +1497,8 @@
                 "B) No children",
                 "C) Two children",
                 "D) No parent"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 126,
@@ -1384,7 +1509,8 @@
                 "B) 2^(h+1) - 1",
                 "C) 2^h - 1",
                 "D) h^2"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 127,
@@ -1395,7 +1521,8 @@
                 "B) 1 2 3",
                 "C) 3 2 1",
                 "D) 2 1 3"
-            ]
+            ],
+            "correctOptionIndex": 0
         },
         {
             "id": 128,
@@ -1406,7 +1533,8 @@
                 "B) Incorrect, it must have cycles",
                 "C) Incorrect, only binary trees are acyclic",
                 "D) Correct, but only for directed trees"
-            ]
+            ],
+            "correctOptionIndex": 0
         },
         {
             "id": 129,
@@ -1417,7 +1545,8 @@
                 "B) Max depth from root to leaf",
                 "C) Number of edges in longest path",
                 "D) Both B and C depending on definition"
-            ]
+            ],
+            "correctOptionIndex": 3
         },
         {
             "id": 130,
@@ -1428,7 +1557,8 @@
                 "B) BFS",
                 "C) Inorder",
                 "D) Postorder"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 131,
@@ -1439,7 +1569,8 @@
                 "B) Every node has 2 children",
                 "C) All levels are filled",
                 "D) Tree is balanced"
-            ]
+            ],
+            "correctOptionIndex": 0
         },
         {
             "id": 132,
@@ -1450,7 +1581,8 @@
                 "B) Missing root print",
                 "C) Missing base case 'if(root == null) return'",
                 "D) All of above"
-            ]
+            ],
+            "correctOptionIndex": 3
         },
         {
             "id": 133,
@@ -1461,7 +1593,8 @@
                 "B) Level number",
                 "C) Total nodes in subtree",
                 "D) Distance from root"
-            ]
+            ],
+            "correctOptionIndex": 0
         },
         {
             "id": 134,
@@ -1472,7 +1605,8 @@
                 "B) Inorder",
                 "C) Postorder",
                 "D) Level order"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 135,
@@ -1483,7 +1617,8 @@
                 "B) 1",
                 "C) NULL",
                 "D) 2"
-            ]
+            ],
+            "correctOptionIndex": 0
         },
         {
             "id": 136,
@@ -1494,7 +1629,8 @@
                 "B) Smaller than root",
                 "C) Equal to root",
                 "D) Greater than right child"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 137,
@@ -1505,7 +1641,8 @@
                 "B) Greater than root",
                 "C) NULL",
                 "D) Even"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 138,
@@ -1516,7 +1653,8 @@
                 "B) O(log n)",
                 "C) O(1)",
                 "D) O(n log n)"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 139,
@@ -1527,7 +1665,8 @@
                 "B) It is in ascending order",
                 "C) It is in descending order",
                 "D) It repeats root"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 140,
@@ -1538,7 +1677,8 @@
                 "B) 5 is ignored or handled as duplicate",
                 "C) BST becomes a graph",
                 "D) Root becomes 5"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 141,
@@ -1549,7 +1689,8 @@
                 "B) Left as far as possible",
                 "C) To the root",
                 "D) To any leaf"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 142,
@@ -1560,7 +1701,8 @@
                 "B) Largest node in left subtree",
                 "C) Parent node",
                 "D) Left child"
-            ]
+            ],
+            "correctOptionIndex": 0
         },
         {
             "id": 143,
@@ -1571,7 +1713,8 @@
                 "B) O(n)",
                 "C) O(1)",
                 "D) O(n^2)"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 144,
@@ -1582,7 +1725,8 @@
                 "B) Look in right",
                 "C) Not found",
                 "D) Error"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 145,
@@ -1593,7 +1737,8 @@
                 "B) Its Inorder Successor or Predecessor",
                 "C) NULL",
                 "D) Its sibling"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 146,
@@ -1604,7 +1749,8 @@
                 "B) Incorrect, 10 > 5",
                 "C) Incorrect, root must be 0",
                 "D) Correct if 10 is balanced"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 147,
@@ -1615,7 +1761,8 @@
                 "B) Pruning subtrees using properties",
                 "C) Contiguous memory",
                 "D) Parallel processing"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 148,
@@ -1626,7 +1773,8 @@
                 "B) Every node in the tree",
                 "C) Only leaf nodes",
                 "D) Only left nodes"
-            ]
+            ],
+            "correctOptionIndex": 1
         },
         {
             "id": 149,
@@ -1637,7 +1785,8 @@
                 "B) O(1)",
                 "C) O(log n)",
                 "D) O(n log n)"
-            ]
+            ],
+            "correctOptionIndex": 2
         },
         {
             "id": 150,
@@ -1647,128 +1796,501 @@
                 "A) Stack",
                 "B) Heap",
                 "C) Binary Search Tree",
-                "D) Linked List",
+                "D) Linked List"
+            ],
+            "correctOptionIndex": 2
+        },
+        {
+            "id": 151,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q151. What is the error in this snippet?  int arr[] = {1, 2, 3, 4, 5};for(int i = 0; i <= arr.length; i++){    System.out.print(arr[i] + \" \");}",
+            "options": [
                 "A) Infinite loop",
-                "B) Index out of bounds due to <=",
-                "C) Skips last element",
-                "D) No error",
+                "B) B) Index out of bounds due to <=",
+                "C) C) Skips last element",
+                "D) D) No error"
+            ],
+            "correctOptionIndex": 1
+        },
+        {
+            "id": 152,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q152. What is the issue with this recursion?  int sum(int n){    if(n == 0) return 0;    sum(n-1);}",
+            "options": [
                 "A) Missing base case",
-                "B) Missing return statement in recursive call",
-                "C) Infinite recursion",
-                "D) Wrong function name",
+                "B) B) Missing return statement in recursive call",
+                "C) C) Infinite recursion",
+                "D) D) Wrong function name"
+            ],
+            "correctOptionIndex": 1
+        },
+        {
+            "id": 153,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q153. Incorrect in this stack overflow check?  if(top == size){    System.out.println(\"Overflow\");}",
+            "options": [
                 "A) Should be top == size - 1",
-                "B) Should be top == 0",
-                "C) Stack never overflows",
-                "D) Condition is correct",
+                "B) B) Should be top == 0",
+                "C) C) Stack never overflows",
+                "D) D) Condition is correct"
+            ],
+            "correctOptionIndex": 0
+        },
+        {
+            "id": 154,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q154. Wrong with this dequeue?  int dequeue(){    return arr[rear--];}",
+            "options": [
                 "A) Dequeue should happen from front",
-                "B) rear should increment",
-                "C) Syntax error",
-                "D) Works fine",
+                "B) B) rear should increment",
+                "C) C) Syntax error",
+                "D) D) Works fine"
+            ],
+            "correctOptionIndex": 0
+        },
+        {
+            "id": 155,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q155. BST validation issue?  if(root.left.data > root.data){    return false;}",
+            "options": [
                 "A) Correct BST validation",
-                "B) Only checks immediate child, not full subtree",
-                "C) Should use >=",
-                "D) Syntax error",
+                "B) B) Only checks immediate child, not full subtree",
+                "C) C) Should use >=",
+                "D) D) Syntax error"
+            ],
+            "correctOptionIndex": 1
+        },
+        {
+            "id": 156,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q156. Bug in this traversal?  Node temp = head;while(temp.next != null){    System.out.print(temp.data + \" \");    temp = temp.next;}",
+            "options": [
                 "A) Infinite loop",
-                "B) First node skipped",
-                "C) Last node not printed",
-                "D) Syntax error",
+                "B) B) First node skipped",
+                "C) C) Last node not printed",
+                "D) D) Syntax error"
+            ],
+            "correctOptionIndex": 2
+        },
+        {
+            "id": 157,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q157. Missing in maxDepth?  int maxDepth(TreeNode root){    if(root == null) return 0;    return Math.max(maxDepth(root.left), maxDepth(root.right));}",
+            "options": [
                 "A) Base case",
-                "B) Recursive call",
-                "C) +1 for current node",
-                "D) Null check",
+                "B) B) Recursive call",
+                "C) C) +1 for current node",
+                "D) D) Null check"
+            ],
+            "correctOptionIndex": 2
+        },
+        {
+            "id": 158,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q158. Wrong with circular queue full condition?  if(rear == size - 1){    System.out.println(\"Full\");}",
+            "options": [
                 "A) Condition is correct",
-                "B) Should use (rear + 1) % size == front",
-                "C) rear should be 0",
-                "D) front should be incremented",
+                "B) B) Should use (rear + 1) % size == front",
+                "C) C) rear should be 0",
+                "D) D) front should be incremented"
+            ],
+            "correctOptionIndex": 1
+        },
+        {
+            "id": 159,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q159. Issue with this DFS?  void dfs(int node){    for(int neigh : adj[node]){        dfs(neigh);    }}",
+            "options": [
                 "A) Syntax error",
-                "B) Missing adjacency list",
-                "C) No visited check -> infinite recursion",
-                "D) DFS cannot be recursive",
+                "B) B) Missing adjacency list",
+                "C) C) No visited check -> infinite recursion",
+                "D) D) DFS cannot be recursive"
+            ],
+            "correctOptionIndex": 2
+        },
+        {
+            "id": 160,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q160. Bug in comparison?  if(str1 == str2){    System.out.println(\"Equal\");}",
+            "options": [
                 "A) Syntax error",
-                "B) Comparing references instead of values",
-                "C) Strings cannot be compared",
-                "D) Should use compareTo() only",
+                "B) B) Comparing references instead of values",
+                "C) C) Strings cannot be compared",
+                "D) D) Should use compareTo() only"
+            ],
+            "correctOptionIndex": 1
+        },
+        {
+            "id": 161,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q161. What does q.peek() return?  Queue<Integer> q = new LinkedList<>();q.add(1); q.add(2); q.remove(); q.add(3);",
+            "options": [
                 "A) 1",
-                "B) 2",
-                "C) 3",
-                "D) Error",
+                "B) B) 2",
+                "C) C) 3",
+                "D) D) Error"
+            ],
+            "correctOptionIndex": 1
+        },
+        {
+            "id": 162,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q162. Height of Tree: root(1), left(2), right(3)?",
+            "options": [
                 "A) 1",
-                "B) 2",
-                "C) 3",
-                "D) 0",
+                "B) B) 2",
+                "C) C) 3",
+                "D) D) 0"
+            ],
+            "correctOptionIndex": 1
+        },
+        {
+            "id": 163,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q163. Nodes in full binary tree with height = 2?",
+            "options": [
                 "A) 2",
-                "B) 3",
-                "C) 4",
-                "D) 1",
+                "B) B) 3",
+                "C) C) 4",
+                "D) D) 1"
+            ],
+            "correctOptionIndex": 1
+        },
+        {
+            "id": 164,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q164. BST elements: 2, 1, 3. Which traversal prints 1 2 3?",
+            "options": [
                 "A) Preorder",
-                "B) Postorder",
-                "C) Inorder",
-                "D) Level order",
+                "B) B) Postorder",
+                "C) C) Inorder",
+                "D) D) Level order"
+            ],
+            "correctOptionIndex": 2
+        },
+        {
+            "id": 165,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q165. Output of Queue loop?  Queue<Integer> q = new LinkedList<>(); q.add(1); q.add(2); q.add(3);while(!q.isEmpty()){ System.out.print(q.remove()+\" \"); }",
+            "options": [
                 "A) 3 2 1",
-                "B) 1 2 3",
-                "C) 2 1 3",
-                "D) Infinite",
+                "B) B) 1 2 3",
+                "C) C) 2 1 3",
+                "D) D) Infinite"
+            ],
+            "correctOptionIndex": 1
+        },
+        {
+            "id": 166,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q166. Output of Stack loop?  Stack<Integer> st = new Stack<>(); st.push(1); st.push(2); st.push(3);while(!st.isEmpty()){ System.out.print(st.pop()+\" \"); }",
+            "options": [
                 "A) 1 2 3",
-                "B) 3 2 1",
-                "C) 2 3 1",
-                "D) Infinite",
+                "B) B) 3 2 1",
+                "C) C) 2 3 1",
+                "D) D) Infinite"
+            ],
+            "correctOptionIndex": 1
+        },
+        {
+            "id": 167,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q167. State of arr?  int arr[] = {4,3,2};for(int i=0;i<2;i++){    if(arr[i] > arr[i+1]){ int t = arr[i]; arr[i] = arr[i+1]; arr[i+1] = t; }}",
+            "options": [
                 "A) 2 3 4",
-                "B) 3 2 4",
-                "C) 3 4 2",
-                "D) 4 3 2",
+                "B) B) 3 2 4",
+                "C) C) 3 4 2",
+                "D) D) 4 3 2"
+            ],
+            "correctOptionIndex": 1
+        },
+        {
+            "id": 168,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q168. State of selection logic?  int arr[] = {3,1,2}; int min=0;for(int j=1;j<3;j++){ if(arr[j] < arr[min]) min=j; }int t = arr[0]; arr[0]=arr[min]; arr[min]=t;",
+            "options": [
                 "A) 1 3 2",
-                "B) 1 2 3",
-                "C) 3 1 2",
-                "D) 2 1 3",
+                "B) B) 1 2 3",
+                "C) C) 3 1 2",
+                "D) D) 2 1 3"
+            ],
+            "correctOptionIndex": 0
+        },
+        {
+            "id": 169,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q169. What is the sum?  int arr[] = {1,2,3,4}; int i=0, j=3, sum=0;while(i<=j){ sum += arr[i] + arr[j]; i++; j--; }",
+            "options": [
                 "A) 10",
-                "B) 12",
-                "C) 20",
-                "D) 8",
+                "B) B) 12",
+                "C) C) 20",
+                "D) D) 8"
+            ],
+            "correctOptionIndex": 1
+        },
+        {
+            "id": 170,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q170. How many calls for fun(5)?  int fun(int n){ if(n==1) return 1; return fun(n-1); }",
+            "options": [
                 "A) 4",
-                "B) 5",
-                "C) 1",
-                "D) Infinite",
+                "B) B) 5",
+                "C) C) 1",
+                "D) D) Infinite"
+            ],
+            "correctOptionIndex": 1
+        },
+        {
+            "id": 171,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q171. Final sum?  Stack<Integer> st = new Stack<>(); st.push(1); st.push(2); st.push(3);int sum = 0; while(!st.isEmpty()){ sum += st.pop(); }",
+            "options": [
                 "A) 6",
-                "B) 5",
-                "C) 3",
-                "D) 0",
+                "B) B) 5",
+                "C) C) 3",
+                "D) D) 0"
+            ],
+            "correctOptionIndex": 0
+        },
+        {
+            "id": 172,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q172. In a BST, the left child is:",
+            "options": [
+                "A) Greater",
+                "B) B. Smaller",
+                "C) C. Equal",
+                "D) D. Random"
+            ],
+            "correctOptionIndex": 1
+        },
+        {
+            "id": 173,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q173. Error in arr[5] = 10 for int arr[5]?",
+            "options": [
+                "A) No error",
+                "B) B. Index out of bounds",
+                "C) C. Syntax error",
+                "D) D. Runtime exception"
+            ],
+            "correctOptionIndex": 1
+        },
+        {
+            "id": 174,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q174. Error in s[0] = 'h' for String s = 'Hello'?",
+            "options": [
+                "A) No error",
+                "B) B. String is immutable",
+                "C) C. Syntax error",
+                "D) D. Logical error"
+            ],
+            "correctOptionIndex": 1
+        },
+        {
+            "id": 175,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q175. Problem in void fun() { fun(); }?",
+            "options": [
+                "A) No issue",
+                "B) B. Infinite recursion",
+                "C) C. Syntax error",
+                "D) D. Compile error"
+            ],
+            "correctOptionIndex": 1
+        },
+        {
+            "id": 176,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q176. Error on empty Stack pop?",
+            "options": [
+                "A) No error",
+                "B) B. Stack overflow",
+                "C) C. Stack underflow",
+                "D) D. Syntax error"
+            ],
+            "correctOptionIndex": 2
+        },
+        {
+            "id": 177,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q177. Error on empty Queue dequeue?",
+            "options": [
+                "A) Overflow",
+                "B) B. Underflow",
+                "C) C. Syntax error",
+                "D) D. No error"
+            ],
+            "correctOptionIndex": 1
+        },
+        {
+            "id": 178,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q178. Error on null head.next?",
+            "options": [
+                "A) Syntax error",
+                "B) B. Null pointer exception",
+                "C) C. Logical error",
+                "D) D. No error"
+            ],
+            "correctOptionIndex": 1
+        },
+        {
+            "id": 179,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q179. Error in if(root.left > root)?",
+            "options": [
+                "A) Syntax error",
+                "B) B. Comparing node incorrectly",
+                "C) C. No error",
+                "D) D. Runtime error"
+            ],
+            "correctOptionIndex": 1
+        },
+        {
+            "id": 180,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q180. Error in int arr[] = new int[-5]?",
+            "options": [
+                "A) No error",
+                "B) B. Negative size array",
+                "C) C. Syntax error",
+                "D) D. Logical error"
+            ],
+            "correctOptionIndex": 1
+        },
+        {
+            "id": 181,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q181. Issue if stack full on push?",
+            "options": [
+                "A) Underflow",
+                "B) B. Overflow",
+                "C) C. No issue",
+                "D) D. Syntax error"
+            ],
+            "correctOptionIndex": 1
+        },
+        {
+            "id": 182,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q182. Error in node.prev.next = node where prev is null?",
+            "options": [
+                "A) No error",
+                "B) B. Null pointer",
+                "C) C. Syntax error",
+                "D) D. Logical error"
+            ],
+            "correctOptionIndex": 1
+        },
+        {
+            "id": 183,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q183. Output of arr[3]?  int arr[] = {1,2,3,4};for(int i=1;i<arr.length;i++){    arr[i] = arr[i] + arr[i-1];}",
+            "options": [
                 "A) 4",
-                "B) 6",
-                "C) 10",
-                "D) 7",
+                "B) B) 6",
+                "C) C) 10",
+                "D) D) 7"
+            ],
+            "correctOptionIndex": 2
+        },
+        {
+            "id": 184,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q184. Output of arr[2]?  int arr[] = {1,2,3,4,5};int i=0, j=4;while(i<j){    int temp = arr[i]; arr[i] = arr[j]; arr[j] = temp;    i++; j--;}",
+            "options": [
                 "A) 1",
-                "B) 3",
-                "C) 5",
-                "D) 4",
+                "B) B) 3",
+                "C) C) 5",
+                "D) D) 4"
+            ],
+            "correctOptionIndex": 1
+        },
+        {
+            "id": 185,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q185. Output of count?  String s = \"aab\"; int count = 0;for(int i=0;i<s.length();i++){    if(s.charAt(i)=='a') count++;}",
+            "options": [
                 "A) 1",
-                "B) 2",
-                "C) 3",
-                "D) 0",
+                "B) B) 2",
+                "C) C) 3",
+                "D) D) 0"
+            ],
+            "correctOptionIndex": 1
+        },
+        {
+            "id": 186,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q186. Output of fun(4)?  int fun(int n){    if(n==0) return 0;    return n + fun(n-1);}",
+            "options": [
                 "A) 6",
-                "B) 10",
-                "C) 8",
-                "D) 4",
+                "B) B) 10",
+                "C) C) 8",
+                "D) D) 4"
+            ],
+            "correctOptionIndex": 1
+        },
+        {
+            "id": 187,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q187. Output of fun(3)?  void fun(int n){    if(n==0) return;    fun(n-1);    System.out.print(n+\" \");}",
+            "options": [
                 "A) 3 2 1",
-                "B) 1 2 3",
-                "C) 2 1 3",
-                "D) 1 3 2",
+                "B) B) 1 2 3",
+                "C) C) 2 1 3",
+                "D) D) 1 3 2"
+            ],
+            "correctOptionIndex": 1
+        },
+        {
+            "id": 188,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q188. Output of sum?  int arr[] = {1,2,3,4}; int i=0, sum=0;while(i<3){ sum += arr[i]; i++; }",
+            "options": [
                 "A) 6",
-                "B) 10",
-                "C) 7",
-                "D) 9",
+                "B) B) 10",
+                "C) C) 7",
+                "D) D) 9"
+            ],
+            "correctOptionIndex": 0
+        },
+        {
+            "id": 189,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q189. What does count represent?  Node temp = head;while(temp != null){ count++; temp = temp.next; }",
+            "options": [
                 "A) Number of nodes",
-                "B) Always 0",
-                "C) Last node value",
-                "D) Error",
+                "B) B) Always 0",
+                "C) C) Last node value",
+                "D) D) Error"
+            ],
+            "correctOptionIndex": 0
+        },
+        {
+            "id": 190,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q190. Output of prev.data after reversal?  Node prev = null, curr = head;while(curr != null){    Node next = curr.next; curr.next = prev;    prev = curr; curr = next;}",
+            "options": [
                 "A) 1",
-                "B) 2",
-                "C) 3",
-                "D) Error",
+                "B) B) 2",
+                "C) C) 3",
+                "D) D) Error"
+            ],
+            "correctOptionIndex": 2
+        },
+        {
+            "id": 191,
+            "topic": "Section 2: Code & Debugging",
+            "question": "Q191. What does st.peek() return?  Stack<Integer> st = new Stack<>();st.push(1); st.push(2); st.pop(); st.push(3);",
+            "options": [
                 "A) 1",
-                "B) 2",
-                "C) 3",
-                "D) Error"
-            ]
+                "B) B) 2",
+                "C) C) 3",
+                "D) D) Error"
+            ],
+            "correctOptionIndex": 2
         }
     ],
     "syllabus": {
@@ -1776,240 +2298,89 @@
             {
                 "name": "Array",
                 "questions": [
-                    {
-                        "id": "array-1",
-                        "title": "Reverse an Array"
-                    },
-                    {
-                        "id": "array-2",
-                        "title": "Check if Array is Palindrome"
-                    },
-                    {
-                        "id": "array-3",
-                        "title": "Two Sum II (Sorted Array)"
-                    },
-                    {
-                        "id": "array-4",
-                        "title": "Remove Duplicates from Sorted Array"
-                    },
-                    {
-                        "id": "array-5",
-                        "title": "Move Zeroes"
-                    },
-                    {
-                        "id": "array-6",
-                        "title": "Sum of Subarray of Size K"
-                    },
-                    {
-                        "id": "array-7",
-                        "title": "Average of Subarray of Size K"
-                    },
-                    {
-                        "id": "array-8",
-                        "title": "Maximum Element in Subarray of Size K"
-                    },
-                    {
-                        "id": "array-9",
-                        "title": "Count Subarrays of Size K"
-                    }
+                    { "id": "array-1", "title": "Reverse an Array" },
+                    { "id": "array-2", "title": "Check Array Palindrome" },
+                    { "id": "array-3", "title": "Two Sum II" },
+                    { "id": "array-4", "title": "Remove Duplicates" },
+                    { "id": "array-5", "title": "Move Zeroes" },
+                    { "id": "array-6", "title": "Sum of Subarray K" },
+                    { "id": "array-7", "title": "Average of Subarray K" },
+                    { "id": "array-8", "title": "Max Element Subarray K" },
+                    { "id": "array-9", "title": "Count Subarrays K" }
                 ]
             },
             {
                 "name": "String",
                 "questions": [
-                    {
-                        "id": "string-1",
-                        "title": "Reverse a String"
-                    },
-                    {
-                        "id": "string-2",
-                        "title": "Check Palindrome String"
-                    },
-                    {
-                        "id": "string-3",
-                        "title": "Count Vowels and Consonants"
-                    },
-                    {
-                        "id": "string-4",
-                        "title": "Reverse each word of String"
-                    },
-                    {
-                        "id": "string-5",
-                        "title": "Reverse Vowels of String"
-                    },
-                    {
-                        "id": "string-6",
-                        "title": "Maximum Vowels in substring of size K"
-                    },
-                    {
-                        "id": "string-7",
-                        "title": "Find All Anagrams in a String"
-                    },
-                    {
-                        "id": "string-8",
-                        "title": "Substring of size three with Distinct Characters"
-                    },
-                    {
-                        "id": "string-9",
-                        "title": "Find Common Characters"
-                    }
+                    { "id": "string-1", "title": "Reverse String" },
+                    { "id": "string-2", "title": "Palindrome String" },
+                    { "id": "string-3", "title": "Count Vowels/Consonants" },
+                    { "id": "string-4", "title": "Reverse Each Word" },
+                    { "id": "string-5", "title": "Reverse Vowels" },
+                    { "id": "string-6", "title": "Max Vowels K" },
+                    { "id": "string-7", "title": "Find All Anagrams" },
+                    { "id": "string-8", "title": "Substring size 3 distinct" },
+                    { "id": "string-9", "title": "Common Characters" }
                 ]
             },
             {
                 "name": "Linked List",
                 "questions": [
-                    {
-                        "id": "ll-1",
-                        "title": "Insert at Beginning"
-                    },
-                    {
-                        "id": "ll-2",
-                        "title": "Insert at End"
-                    },
-                    {
-                        "id": "ll-3",
-                        "title": "Insert at Position k"
-                    },
-                    {
-                        "id": "ll-4",
-                        "title": "Delete First Node"
-                    },
-                    {
-                        "id": "ll-5",
-                        "title": "Delete Last Node"
-                    },
-                    {
-                        "id": "ll-6",
-                        "title": "Search an Element"
-                    },
-                    {
-                        "id": "ll-7",
-                        "title": "Reverse a Linked List"
-                    },
-                    {
-                        "id": "ll-8",
-                        "title": "Linked List Cycle"
-                    },
-                    {
-                        "id": "ll-9",
-                        "title": "Count Number of Nodes"
-                    }
+                    { "id": "ll-1", "title": "Insert at Beginning" },
+                    { "id": "ll-2", "title": "Insert at End" },
+                    { "id": "ll-3", "title": "Insert at Position" },
+                    { "id": "ll-4", "title": "Delete First" },
+                    { "id": "ll-5", "title": "Delete Last" },
+                    { "id": "ll-6", "title": "Search Element" },
+                    { "id": "ll-7", "title": "Reverse Linked List" },
+                    { "id": "ll-8", "title": "Linked List Cycle" },
+                    { "id": "ll-9", "title": "Count Nodes" }
                 ]
             },
             {
                 "name": "Stack & Queues",
                 "questions": [
-                    {
-                        "id": "sq-1",
-                        "title": "Valid Parentheses"
-                    },
-                    {
-                        "id": "sq-2",
-                        "title": "Remove All Adjacent Duplicates in String"
-                    },
-                    {
-                        "id": "sq-3",
-                        "title": "Baseball game(Stack operations)"
-                    },
-                    {
-                        "id": "sq-4",
-                        "title": "Backspace String compare"
-                    },
-                    {
-                        "id": "sq-5",
-                        "title": "Implement Stack using Queues"
-                    },
-                    {
-                        "id": "sq-6",
-                        "title": "Maximum Nesting Depth of the Parentheses"
-                    },
-                    {
-                        "id": "sq-7",
-                        "title": "Next Greater Element"
-                    },
-                    {
-                        "id": "sq-8",
-                        "title": "Implement Queue using Stack"
-                    },
-                    {
-                        "id": "sq-9",
-                        "title": "Design Circular Deque"
-                    }
+                    { "id": "sq-1", "title": "Valid Parentheses" },
+                    { "id": "sq-2", "title": "Remove Adjacent Duplicates" },
+                    { "id": "sq-3", "title": "Baseball Game" },
+                    { "id": "sq-4", "title": "Backspace String Compare" },
+                    { "id": "sq-5", "title": "Stack using Queue" },
+                    { "id": "sq-6", "title": "Max Nesting Depth" },
+                    { "id": "sq-7", "title": "Next Greater Element" },
+                    { "id": "sq-8", "title": "Queue using Stack" },
+                    { "id": "sq-9", "title": "Circular Deque" },
+                    { "id": "sq-10", "title": "Push/Pop implementation" },
+                    { "id": "sq-11", "title": "Queue basic" }
                 ]
             },
             {
                 "name": "Tree",
                 "questions": [
-                    {
-                        "id": "tree-1",
-                        "title": "Count Total Nodes in a Binary Tree"
-                    },
-                    {
-                        "id": "tree-2",
-                        "title": "Height (Max Depth) of Binary Tree"
-                    },
-                    {
-                        "id": "tree-3",
-                        "title": "Print Preorder Traversal"
-                    },
-                    {
-                        "id": "tree-4",
-                        "title": "Print Postorder Traversal"
-                    },
-                    {
-                        "id": "tree-5",
-                        "title": "Print Inorder Traversal"
-                    },
-                    {
-                        "id": "tree-6",
-                        "title": "Symmetric Tree"
-                    },
-                    {
-                        "id": "tree-7",
-                        "title": "Cousins in Binary Tree"
-                    },
-                    {
-                        "id": "tree-8",
-                        "title": "Binary Tree Level Order traversal"
-                    },
-                    {
-                        "id": "tree-9",
-                        "title": "Find Maximum & Minimum Value in Tree"
-                    },
-                    {
-                        "id": "tree-10",
-                        "title": "Diameter of Binary tree"
-                    }
+                    { "id": "tree-1", "title": "Count Nodes" },
+                    { "id": "tree-2", "title": "Max Depth" },
+                    { "id": "tree-3", "title": "Preorder" },
+                    { "id": "tree-4", "title": "Postorder" },
+                    { "id": "tree-5", "title": "Inorder" },
+                    { "id": "tree-6", "title": "Symmetric Tree" },
+                    { "id": "tree-7", "title": "Cousins" },
+                    { "id": "tree-8", "title": "Level Order" },
+                    { "id": "tree-9", "title": "Max/Min in Tree" },
+                    { "id": "tree-10", "title": "Diameter" }
                 ]
             },
             {
                 "name": "Graph",
                 "questions": [
-                    {
-                        "id": "graph-1",
-                        "title": "BFS Traversal of Graph"
-                    },
-                    {
-                        "id": "graph-2",
-                        "title": "DFS Traversal of Graph"
-                    },
-                    {
-                        "id": "graph-3",
-                        "title": "Count number of connected components"
-                    }
+                    { "id": "graph-1", "title": "BFS Traversal" },
+                    { "id": "graph-2", "title": "DFS Traversal" },
+                    { "id": "graph-3", "title": "Connected Components" }
                 ]
             },
             {
                 "name": "Recursion",
                 "questions": [
-                    {
-                        "id": "rec-1",
-                        "title": "Power of Two"
-                    },
-                    {
-                        "id": "rec-2",
-                        "title": "Reverse Linked List"
-                    }
+                    { "id": "rec-1", "title": "Power of Two" },
+                    { "id": "rec-2", "title": "Reverse Linked List" }
                 ]
             }
         ]
